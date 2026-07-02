@@ -1,6 +1,6 @@
 {
   "name": "react-icons-picker",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "description": "A React icon picker for react-icons icons, with a picker component and an icon renderer. No CSS loader required.",
   "keywords": [
     "react",
@@ -12,10 +12,20 @@
   ],
   "main": "dist/index.js",
   "module": "dist/index.es.js",
+  "types": "index.d.ts",
   "files": [
     "dist",
-    "src"
+    "src",
+    "index.d.ts"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NyambayarSaint/react-icons-picker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NyambayarSaint/react-icons-picker/issues"
+  },
+  "homepage": "https://github.com/NyambayarSaint/react-icons-picker#readme",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "storybook": "start-storybook -p 6006",
