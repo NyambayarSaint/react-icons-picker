@@ -5,7 +5,7 @@
 react-icons-picker is a React icon picker for react-icons icons. It contains both a picker component and an icon renderer. Doesn't need any css loader. Ships with TypeScript definitions out of the box.
 [Sandbox Demo](https://codesandbox.io/s/ecstatic-bose-v4mhi9).
 
-![Icon Picker Demo](https://res.cloudinary.com/bla2/image/upload/v1665368904/samples/ezgif.com-gif-maker_tk9ciu.gif)
+![Icon Picker Demo](assets/react-icons-picker.gif)
 
 ## Installation
 
